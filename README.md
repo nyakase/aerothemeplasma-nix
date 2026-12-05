@@ -30,7 +30,7 @@ Add aerothemeplasma-nix as a flake input and NixOS module.
         aerothemeplasma-nix.nixosModules.aerothemeplasma-nix
       ];
     };
-  }
+  };
 }
 ```
 
@@ -40,6 +40,7 @@ Add aerothemeplasma-nix as a flake input and NixOS module.
 To install the theme, add this to your NixOS configuration (edge cases are described below):
 
 ```nix
+nix.settings.experimental-features = [ "nix-command" "flakes" ];
 boot.plymouth.enable = true;
 services.displayManager.sddm.enable = true;
 services.desktopManager.plasma6.enable = true;
@@ -64,6 +65,16 @@ Grab it from `C:\Windows\Fonts\lucon.ttf`. Its version should be 327680, which y
 
 ### Go to town
 Rebuild and reboot your system. You can open the session list with the bottom-left button if using the SDDM theme. Select one of the AeroThemePlasma sessions if not pre-selected.
+
+<details>
+
+<summary>Rebuild command</summary>
+
+```sh
+sudo nixos-rebuild switch --flake /etc/nixos#hostname
+```
+
+</details>
 
 When booting into the session for the first time, a setup wizard will launch and help you finish applying the Plasma theme. Have fun!
 
