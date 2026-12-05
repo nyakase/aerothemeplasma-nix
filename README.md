@@ -30,7 +30,7 @@ Add aerothemeplasma-nix as a flake input and NixOS module.
         aerothemeplasma-nix.nixosModules.aerothemeplasma-nix
       ];
     };
-  }
+  };
 }
 ```
 
@@ -40,6 +40,7 @@ Add aerothemeplasma-nix as a flake input and NixOS module.
 To install the theme, add this to your NixOS configuration (edge cases are described below):
 
 ```nix
+nix.settings.experimental-features = [ "nix-command" "flakes" ];
 boot.plymouth.enable = true;
 services.displayManager.sddm.enable = true;
 services.desktopManager.plasma6.enable = true;
@@ -63,9 +64,11 @@ If you use full disk encryption, Plymouth shows a password screen [(though NixOS
 Grab it from `C:\Windows\Fonts\lucon.ttf`. Its version should be 327680, which you can check with `fc-query -f "%{fontversion}" lucon.ttf`. Then add it to your Nix store with `nix store add-file lucon.ttf`.
 
 ### Go to town
-Rebuild and reboot your system. You can open the session list with the bottom-left button if using the SDDM theme. Select one of the AeroThemePlasma sessions if not pre-selected.
+[Rebuild][rebuild] and reboot your system. You can open the session list with the bottom-left button if using the SDDM theme. Select one of the AeroThemePlasma sessions if not pre-selected.
 
 When booting into the session for the first time, a setup wizard will launch and help you finish applying the Plasma theme. Have fun!
+
+[rebuild]: https://wiki.nixos.org/wiki/Nixos-rebuild#with_Flakes
 
 ## Uninstallation
 Remove the [NixOS module](#modules) and [associated options](#configuration) from your configuration. You can switch back to your old theme in [System Settings](https://userbase.kde.org/System_Settings):
