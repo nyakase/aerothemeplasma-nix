@@ -46,8 +46,8 @@
               domain = "gitgud.io";
               owner = "aeroshell";
               repo = "aeroshell-workspace";
-              rev = "abb45d8d00e128e2cb85ec608161ad498abd3a20";
-              hash = "sha256-OZHDjT1s732wmlEeyvAjG1D+zWjz9O6lGYVhZlPfKBw=";
+              rev = "8c5f5bcb49abe03b8156ed8708085f7da48602f6";
+              hash = "sha256-/k0yDCBWpQ0lZk9/kVyfF6CJhzm6NILJdf1eshuXwkY=";
               forceFetchGit = true;
             };
             aerothemeplasma-icons-repo = pkgs.fetchFromGitLab {
