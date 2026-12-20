@@ -8,7 +8,7 @@
 }:
 stdenv.mkDerivation {
   pname = "aeroshell-libtaskmanager";
-  version = "2026-02-21";
+  version = "2026-12-19";
   src = aeroshell-workspace-repo;
 
   ninjaFlags = [ "taskmanagerplugin" ];
