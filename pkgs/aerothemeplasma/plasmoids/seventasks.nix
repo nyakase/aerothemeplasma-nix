@@ -9,7 +9,7 @@
 }:
 stdenv.mkDerivation {
   pname = "aerothemeplasma-seventasks";
-  version = "2026-10-12";
+  version = "2026-12-19";
   src = aerothemeplasma-repo;
 
   buildInputs = with kdePackages; [

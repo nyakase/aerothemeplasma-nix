@@ -62,8 +62,8 @@
               domain = "gitgud.io";
               owner = "aeroshell";
               repo = "atp/aerothemeplasma";
-              rev = "f51ca15f4668a81d908505b422e5d560f35fe241";
-              hash = "sha256-VqJVWRNbapfkCDsJGFx0NAuy3A0W34XXnam7HbMHIiU=";
+              rev = "601f56e6f04890a0e3abb766c7811d6432315c24";
+              hash = "sha256-TaDybKcfkpQcTlBN31EVrag5tSgXiAILf4jAHUp1yN4=";
               forceFetchGit = true;
             };
 
